@@ -478,8 +478,8 @@ advanced:
   # 排序权重（用于重新排序不同平台的热搜）
   # 合起来等于 1
   weight:
-    rank: 0.6                         # 排名权重
-    frequency: 0.3                    # 频次权重
+    rank: 0.8                         # 排名权重
+    frequency: 0.1                    # 频次权重
     hotness: 0.1                      # 热度权重
 
   # 多账号限制
@@ -495,3 +495,7 @@ advanced:
     slack: 4000
   batch_send_interval: 3              # 批次发送间隔（秒）
   feishu_message_separator: "━━━━━━━━━━━━━━━━"
+  #
+  schedule:
+  enabled: true
+  preset: "morning_evening"     # 改这里就行
